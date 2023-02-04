@@ -35,6 +35,7 @@
             
 - 목차가 끝났을 경우 나눔선으로 구분해 줍니다.
 - 링크, 숫자(해상도 등), 표같은 설명이 너무 많은 경우 페이지 링크를 걸고 역자 설명을 남깁니다.
+
         - 역자설명
             자세한 설명은 [Platform considerations](https://developer.apple.com/design/human-interface-guidelines/foundations/color#platform-considerations)을 참고하세요.
             
@@ -58,14 +59,14 @@
 - Platform considerations 는 다음과 같이 작성합니다.
 <img width="611" alt="스크린샷 2022-10-21 오전 7 01 15" src="https://user-images.githubusercontent.com/94854258/216758404-29146173-517d-4b09-b973-95ed13531ae6.png">
 
-→ 영문 그대로, 이탤릭체
+    → 영문 그대로, 이탤릭체
 
 <br>
 
 # Resources
-
 - Resources는 다음과 같이 작성합니다.
-<img width="936" alt="스크린샷 2022-10-21 오후 1 03 26" src="https://user-images.githubusercontent.com/94854258/216758412-55b8e14c-5783-4b0c-b7e7-fd796fe1e61e.p
+<img width="936" alt="스크린샷 2022-10-21 오후 1 03 26" src="https://user-images.githubusercontent.com/94854258/216758852-252338ef-307a-4c38-a4e2-636c5738d4dd.png">
+
  기본적으로 HIG 의 Resources를 그대로 복사해서 붙입니다. 이후 Videos의 크기를 조절해서 위와 같이 정리합니다. 
 
 <br>
